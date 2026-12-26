@@ -1,0 +1,35 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>
+      {% block title %}Giày thời trang cao cấp{% endblock %}
+      | PLATD
+    </title>
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="{% static 'store/vendor/bootstrap/css/bootstrap.min.css' %}">
+    <!-- CSS dùng chung -->
+    <link rel="stylesheet" href="{% static 'store/css/base.css' %}">
+    <!-- CSS riêng từng trang -->
+    {% block extra_css %}{% endblock %}
+  </head>
+  <body class="d-flex flex-column min-vh-100">
+    <!-- Header -->
+    {% include "store/components/header.html" %}
+    <!-- Nội dung chính -->
+    <main class="flex-grow-1">
+      {% include "store/components/messages.html" %}
+      {% block content %}{% endblock %}
+    </main>
+    <!-- Footer -->
+    {% include "store/components/footer.html" %}
+    <!-- Bootstrap JavaScript -->
+    <script src="{% static 'store/vendor/bootstrap/js/bootstrap.bundle.min.js' %}"></script>
+    <!-- JavaScript dùng chung -->
+    <script src="{% static 'store/js/main.js' %}"></script>
+    <!-- JavaScript riêng từng trang -->
+    {% block extra_js %}{% endblock %}
+  </body>
+</html>

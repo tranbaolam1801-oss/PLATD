@@ -1,0 +1,331 @@
+/* ================= HEADER ================= */
+
+header .navbar {
+  min-height: 85px;
+}
+
+/* ================= LOGO ================= */
+
+header .navbar-brand img {
+  width: auto;
+  height: 55px;
+  object-fit: contain;
+}
+
+/* ================= MENU ================= */
+
+header .navbar-nav .nav-link {
+  color: #6b5e55;
+  font-size: 16px;
+  font-weight: 400;
+  white-space: nowrap;
+  transition: 0.2s;
+}
+
+header .navbar-nav .nav-link:hover {
+  color: #382615;
+  border-bottom-color: #b39565;
+}
+
+header .navbar-nav .nav-link.active {
+  color: #382615;
+  font-weight: 600;
+  border-bottom-color: #b39565;
+}
+
+/* ================= TÌM KIẾM ================= */
+
+header .search-box {
+  position: relative;
+  width: 240px;
+}
+
+header .search-box input {
+  width: 100%;
+  height: 40px;
+  padding: 0 16px;
+  font-size: 14px;
+  border: 1px solid #dedede;
+  border-radius: 25px;
+  transition: 0.2s;
+}
+
+header .search-box input::placeholder {
+  color: #999999;
+}
+
+header .search-box input:focus {
+  box-shadow: none;
+  border-color: #b39565;
+}
+
+/* Icon kính lúp */
+
+header .search-icon {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #b5b5b5;
+  pointer-events: none;
+}
+
+/* Ẩn kính lúp khi nhập nội dung */
+
+header .search-box input:not(:placeholder-shown) + .search-icon {
+  display: none;
+}
+
+/* ================= GIỎ HÀNG ================= */
+
+header .cart-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #382615;
+  font-size: 24px;
+  text-decoration: none;
+  transition: 0.2s;
+}
+
+header .cart-icon:hover {
+  color: #b39565;
+}
+
+/* Số lượng sản phẩm trong giỏ hàng */
+
+header .cart-count {
+  background-color: #382615;
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: 500;
+}
+
+/* ================= TÀI KHOẢN ================= */
+
+/* Nút tài khoản */
+
+header .account-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: none;
+  color: #382615;
+  padding: 0;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+header .account-btn:hover {
+  color: #b39565;
+}
+
+/* Avatar khi đã đăng nhập */
+
+header .avatar {
+  width: 38px;
+  height: 38px;
+  background-color: #f8f5f2;
+  border: 1px solid #e5ddd5;
+  border-radius: 50%;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+header .avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ================= DROPDOWN TÀI KHOẢN ================= */
+
+/* ================= TÀI KHOẢN ================= */
+
+/* Nút tài khoản */
+
+header .account-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+/* Avatar trên thanh menu */
+
+header .avatar {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  object-fit: cover;
+  background-color: #f8f5f2;
+  border: 1px solid #e5ddd5;
+  transition: 0.25s;
+}
+
+header .avatar:hover {
+  border-color: #b39565;
+  transform: scale(1.05);
+}
+
+/* Menu xổ xuống */
+
+header .account-menu {
+  width: 300px;
+  max-width: 90vw;
+  padding: 10px 0;
+  margin-top: 15px;
+  border: 1px solid #f0ebe6;
+  border-radius: 16px;
+  background-color: #ffffff;
+  box-shadow: 0 8px 30px rgba(56, 38, 21, 0.1);
+}
+
+/* Mũi tên phía trên */
+
+header .account-menu::before {
+  content: "";
+  position: absolute;
+  top: -7px;
+  right: 12px;
+  width: 14px;
+  height: 14px;
+  background-color: white;
+  transform: rotate(45deg);
+}
+
+/* Avatar bên trong menu */
+
+header .profile-avatar {
+  width: 75px;
+  height: 75px;
+  border-radius: 50%;
+  object-fit: cover;
+  background-color: #f8f5f2;
+  border: 1px solid #e5ddd5;
+  padding: 3px;
+}
+
+/* Thay đổi ảnh đại diện */
+
+header .upload-avatar {
+  font-size: 13px;
+  color: #927348;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+header .upload-avatar:hover {
+  color: #382615;
+  text-decoration: underline;
+}
+
+/* Các chức năng tài khoản */
+
+header .account-menu .dropdown-item {
+  padding: 12px 24px;
+  font-size: 14px;
+  font-weight: 400;
+  color: #382615;
+  transition: 0.2s;
+}
+
+header .account-menu .dropdown-item:hover {
+  background-color: #f8f5f2;
+  color: #927348;
+}
+
+/* Đường kẻ phân cách */
+
+header .dropdown-divider {
+  border-color: #eee9e4;
+}
+
+/* Định dạng chung hai nút */
+
+header .btn-login,
+header .btn-register {
+  padding: 10px 16px;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: 500;
+  transition: 0.25s;
+}
+
+/* Nút đăng nhập */
+
+header .btn-login {
+  background-color: #382615;
+  color: white;
+  border: 1px solid #382615;
+}
+
+header .btn-login:hover {
+  background-color: #5a402b;
+  border-color: #5a402b;
+  color: white;
+}
+
+/* Nút đăng ký */
+
+header .btn-register {
+  background-color: #f8f5f2;
+  color: #382615;
+  border: 1px solid #e5ddd5;
+}
+
+header .btn-register:hover {
+  background-color: #eee5da;
+  border-color: #d6b89a;
+  color: #382615;
+}
+/* ================= RESPONSIVE ================= */
+
+/* Laptop màn hình nhỏ */
+
+@media (min-width: 1200px) and (max-width: 1450px) {
+  header .navbar-nav .nav-link {
+    font-size: 14px;
+  }
+
+  header .navbar-brand img {
+    height: 48px;
+  }
+
+  header .search-box {
+    width: 190px;
+  }
+
+  header .avatar {
+    width: 35px;
+    height: 35px;
+  }
+}
+
+/* Máy tính bảng và điện thoại */
+
+@media (max-width: 1199px) {
+  header .navbar {
+    min-height: 70px;
+  }
+
+  header .navbar-brand img {
+    height: 45px;
+  }
+
+  header .navbar-nav {
+    padding-top: 15px;
+  }
+
+  header .search-box {
+    width: 100%;
+  }
+
+  header .account-menu {
+    width: 280px;
+  }
+}
